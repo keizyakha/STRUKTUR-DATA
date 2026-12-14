@@ -939,11 +939,7 @@ int main()
 
 ### Output Guided 1 :
 
-![Screenshot Output Unguided](https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_Guided(1).png)
-(https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_Guided(2).png)
-(https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_Guided(3).png)
-(https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_Guided(4).png)
-(https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_Guided(5).png)
+![Screenshot Output Unguided](https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_Guided(1).png)(https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_Guided(2).png)(https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_Guided(3).png)(https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_Guided(4).png)(https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_Guided(5).png)
 
 penjelasan guided 1
 
@@ -1771,9 +1767,7 @@ int main()
 
 ### Output Unguided 2 :
 
-![Screenshot Output Unguided](https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_soal2(1).png)
-(https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_soal2(2).png)
-(https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_soal2(3).png)
+![Screenshot Output Unguided](https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_soal2(1).png)(https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_soal2(2).png)(https://github.com/keizyakha/STRUKTUR-DATA/blob/main/MODUL13/Screenshot_Output_soal2(3).png)
 
 penjelasan unguided 2
 
